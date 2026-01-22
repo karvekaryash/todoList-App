@@ -1,0 +1,42 @@
+
+
+
+GET http://localhost:3000/todos/?search_q=Buy/
+
+
+
+GET http://localhost:3000/todos/123/
+
+
+
+GET http://localhost:3000/agenda/?date=2021-02-22
+
+
+
+POST http://localhost:3000/todos/
+Content-Type: Application/json
+
+{
+ "id": 123,
+ "todo": "Finalize event Color",
+ "priority": "LOW",
+ "status": "TO DO",
+ "category": "HOME",
+ "dueDate": "2021-02-22"
+}
+
+
+
+
+DELETE http://localhost:3000/todos/2/
+
+
+
+
+
+PUT http://localhost:3000/todos/3/
+Content-Type: Application/json
+
+{ "dueDate": "2021-01-12" }
+
+
